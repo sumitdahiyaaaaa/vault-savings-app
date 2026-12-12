@@ -1,63 +1,90 @@
 # Vault — Goal-Driven Savings App
 
-Vault is a personal savings accountability web app that rewards users
-for actually meeting their savings goals. Set a target, save up, and
-earn interest when you follow through.
+A full-stack personal finance web application designed to encourage financial discipline through savings goals, progress tracking, and reward-based incentives.
 
-## What it does
+Developed collaboratively as part of the Fall 2026 Software Engineering course at Georgia State University.
 
-- Sign in with Google — no separate account needed
-- Answer a short questionnaire about your monthly expenses
-  (rent, groceries, food, transport, utilities, etc.)
-- Set a savings goal: a target amount and a deadline of 1 to 4 months
-- Log your savings progress throughout the goal period
-- If you meet your goal → earn interest on your saved amount
-- If you miss your goal → no reward (no partial credit)
+## Key Features
+
+- Secure authentication using Google OAuth.
+- Personalized expense questionnaire.
+- Savings goal creation and progress tracking.
+- Financial dashboard.
+- Goal-based reward system.
+- Stripe subscription billing and checkout integration.
+- Automated goal settlement.
+- Unit and end-to-end testing infrastructure.
+
+## Technology Stack
+
+| Component | Technology |
+|---|---|
+| Frontend | Next.js, React, TypeScript |
+| Backend | Next.js API Routes |
+| Authentication | NextAuth.js, Google OAuth |
+| Database | PostgreSQL, Neon |
+| ORM | Prisma |
+| Payments | Stripe |
+| Testing | Vitest, Playwright |
+| Deployment | Vercel |
+| Version Control | Git, GitHub |
+
+## Individual Contributions — Sumit Dahiya
+
+My primary responsibility was Stream C: Billing and Subscription Management.
+
+- Developed Stripe Checkout Session integration.
+- Worked on premium subscription billing.
+- Implemented server-side checkout functionality.
+- Configured Stripe sandbox products and pricing.
+- Added two unit tests for checkout session functionality.
+- Contributed to technical documentation and collaborative development.
+- Used Git branches, commits, and pull requests for feature integration.
+
+**Feature contribution:** [Stripe Billing and Checkout Session — Pull Request #3](https://github.com/itsmep4rth/vault-savings-app/pull/3)
 
 ## Reward Tiers
 
-| Plan      | Interest on Completed Goal |
-|-----------|---------------------------|
-| Free      | 1%                        |
-| Premium   | 3%                        |
+| Plan | Reward on Completed Goal |
+|---|---:|
+| Free | 1% |
+| Premium | 3% |
 
-Goal must be fully met to receive any reward.
-
-## Tech Stack
-
-- **Frontend:** Next.js (React)
-- **Auth:** NextAuth.js with Google OAuth
-- **Database:** PostgreSQL (Supabase / Neon)
-- **Payments:** Stripe (subscription billing)
-- **Hosting:** Vercel
+Users must fully complete their savings goals to qualify for rewards under the application's proposed reward model.
 
 ## Getting Started
 
-1. Clone the repo
-   git clone https://github.com/your-username/vault-savings-app.git
+Clone the repository:
 
-2. Install dependencies
-   cd vault-savings-app
-   npm install
+```bash
+git clone https://github.com/sumitdahiyaaaaa/vault-savings-app.git
+cd vault-savings-app
+npm install
+```
 
-3. Set up environment variables
-   Copy .env.example to .env.local and fill in your keys:
-   - GOOGLE_CLIENT_ID
-   - GOOGLE_CLIENT_SECRET
-   - DATABASE_URL
-   - NEXTAUTH_SECRET
-   - STRIPE_SECRET_KEY
+Configure the required environment variables using `.env.example`.
 
-4. Run the development server
-   npm run dev
+Start the development server:
 
-## Team
+```bash
+npm run dev
+```
 
-- Jemor Colin Ballentine — @cballent
-- Parth M. Chavan — @itsmep4rth
-- Sumit Dahiya — @github-username
-- Sanjar Yakshimuradov — @sunjulyq
+## Development Team
 
-## Status
+- Jemor Colin Ballentine — [@cballent](https://github.com/cballent)
+- Parth M. Chavan — [@itsmep4rth](https://github.com/itsmep4rth)
+- Sumit Dahiya — [@sumitdahiyaaaaa](https://github.com/sumitdahiyaaaaa)
+- Sanjar Yakshimuradov — [@sunjulyq](https://github.com/sunjulyq)
 
-🚧 In active development
+## Academic Context
+
+- **University:** Georgia State University
+- **Course:** Software Engineering
+- **Semester:** Fall 2026
+
+This repository is a personal fork of the original collaborative project, highlighting my individual software engineering contributions.
+
+## Project Status
+
+Academic software engineering prototype. Stripe payments are intended for sandbox testing.
